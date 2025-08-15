@@ -1,0 +1,107 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+
+#cards{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.coin{
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 16px;
+    width: 220px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    margin: 16px;
+    background-color: #fff;
+}
+
+.imagestyle{
+
+    width: 34px;
+    height: 64px;
+    object-fit: cover;
+    margin-Bottom: 12px;
+}
+
+.titlestyle{
+    font-Size: 1.2rem;
+    margin: 8px 0;
+}
+
+.infostyle{
+    font-Size: 0.9rem;
+    margin: 4px 0;
+}
+
+.button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 20px 0;
+  justify-content: center;
+}
+
+.button input[type="number"] {
+  padding: 8px 12px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.button input[type="number"]:focus {
+  border-color: #4a90e2;
+  box-shadow: 0 0 5px rgba(74, 144, 226, 0.5);
+}
+
+.button button {
+  padding: 8px 16px;
+  font-size: 16px;
+  background-color: #4a90e2;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.button button:hover {
+  background-color: #3a7bc8;
+  transform: translateY(-2px);
+}
+
+.button button:active {
+  background-color: #336cab;
+  transform: translateY(0);
+}
+.header {
+  font-size: 2.5rem;
+  font-weight: 800;
+  text-align: center;
+  margin: 20px 0 30px;
+  letter-spacing: 1.5px;
+
+  /* gradient text */
+  background: linear-gradient(90deg, #4a90e2, #00d4ff);
+  -webkit-background-clip: text; /* Safari/Chrome */
+  background-clip: text;         /* others that support it */
+  color: transparent;             /* important: avoids “white” showing */
+  -webkit-text-fill-color: transparent; /* Safari needs this */
+
+  /* depth */
+  text-shadow: 6px 6px 8px rgba(0,0,0,0.3);
+}
